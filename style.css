@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f2f2f2;
+}
+
+header {
+    background: #1a75ff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #0047b3;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #cccccc;
+}
+
+/* Titluri */
+h2 {
+    font-size: 24px;
+    color: #003d99;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border: 2px solid #003d99;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #003d99;
+}
+
+/* Imagini */
+.rounded {
+    width: 60%;
+    border-radius: 18px;
+    opacity: 0.95;
+}
+
+.monitor {
+    width: 45%;
+    border-radius: 20px;
+    margin: 10px;
+}
